@@ -4,6 +4,7 @@ Super fighters video-game continues in various arenas. Initiate the game with"Pe
 You're able to earn a teamwork with"Stage Mode" selection by way of one's friend together against enemies. Incidentally, keep your self from T.N.T boxes through the duration of the videogame. Whenever these boxes burst, it is going to hurt you hard in the event that you are close some one of them.
 
 ![](http://www.superfightersunblocked.club/img/player2.png)
+Source: [http://www.superfightersunblocked.club/img/player2.png](http://www.superfightersunblocked.club/img/player2.png)
 
 You're able to look in scoreboard using"TAB" key to receive details concerning advancement. And you can also utilize"Space Bar" button re start the match by the end. We expect you have pleasure.
 
